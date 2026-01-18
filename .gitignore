@@ -1,4 +1,4 @@
 .env
 .venv
-
 /backend/__pycache__ 
+/cursor_rules/ 
